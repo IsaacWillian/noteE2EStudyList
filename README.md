@@ -17,6 +17,13 @@ O **Note E2E Study List** é um app simples com duas telas:
 
 ## 🧪 O que é testado
 
+
+### Video
+
+https://github.com/user-attachments/assets/84f02b26-4a5b-4b68-aeae-86d9792b2a90
+
+
+
 | Cenário | Descrição |
 |---|---|
 | Estado vazio | Verifica que a mensagem e o ícone de estado vazio aparecem ao abrir o app sem notas |
